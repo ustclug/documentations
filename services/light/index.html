@@ -3356,7 +3356,6 @@
 <li>light-mysql</li>
 <li>light-freeradius</li>
 <li>light-server</li>
-<li>light-socks5</li>
 <li>light-web</li>
 </ul>
 </li>
@@ -3366,10 +3365,7 @@
 <li>light.ustclug.org → light-web.d.ustclug.org</li>
 </ul>
 </li>
-<li>vdp.s.ustclug.org<ul>
-<li>LUG FTP: <a href="https://ftp.lug.ustc.edu.cn/light/">https://ftp.lug.ustc.edu.cn/light/</a></li>
-</ul>
-</li>
+<li><a href="../ftp/">LUG FTP</a>: <a href="https://ftp.lug.ustc.edu.cn/light/">https://ftp.lug.ustc.edu.cn/light/</a></li>
 </ul>
 <h2 id="deploy">Deploy<a class="headerlink" href="#deploy" title="Permanent link">&para;</a></h2>
 <p>Deploy script: <a href="https://github.com/ustclug/docker-run-script/tree/master/light"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M128 96v64h128V96c0-35.3-28.7-64-64-64s-64 28.7-64 64m-64 64V96c0-70.7 57.3-128 128-128S320 25.3 320 96v64c35.3 0 64 28.7 64 64v224c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V224c0-35.3 28.7-64 64-64"/></svg></span> docker-run-script/light</a></p>
@@ -3377,7 +3373,7 @@
 <ol>
 <li>mysql</li>
 <li>freeradius, light-web</li>
-<li>squid</li>
+<li>server</li>
 </ol>
 <h2 id="add-new-domain">Add new domain<a class="headerlink" href="#add-new-domain" title="Permanent link">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/ustclug/light-list
@@ -3398,7 +3394,7 @@
 </code></pre></div>
 <h2 id="shutdown">Shutdown<a class="headerlink" href="#shutdown" title="Permanent link">&para;</a></h2>
 <ol>
-<li>Stop two containers: <code>light-server</code> &amp; <code>light-socks</code></li>
+<li>Stop two containers: <code>light-server</code></li>
 <li>Set restart policy to <code>no</code> (See <a href="https://docs.docker.com/config/containers/start-containers-automatically/#use-a-restart-policy">Docker Documentation</a>)</li>
 </ol>
 <h2 id="logs">Logs<a class="headerlink" href="#logs" title="Permanent link">&para;</a></h2>
