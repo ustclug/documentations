@@ -22,14 +22,12 @@ Servers:
     * light-mysql
     * light-freeradius
     * light-server
-    * light-socks5
     * light-web
 * gateway-el.s.ustclug.org (port mapping + reverse proxy)
     * 29979 → light-server.d.ustclug.org:29979
     * 29980 → light-server.d.ustclug.org:29980
     * light.ustclug.org → light-web.d.ustclug.org
-* vdp.s.ustclug.org
-    * LUG FTP: <https://ftp.lug.ustc.edu.cn/light/>
+* [LUG FTP](ftp.md): <https://ftp.lug.ustc.edu.cn/light/>
 
 ## Deploy
 
@@ -39,7 +37,7 @@ Deploy order:
 
 1. mysql
 2. freeradius, light-web
-3. squid
+3. server
 
 ## Add new domain
 
@@ -68,7 +66,7 @@ optimize table radacct_backup;
 
 ## Shutdown
 
-1. Stop two containers: `light-server` & `light-socks`
+1. Stop two containers: `light-server`
 2. Set restart policy to `no` (See [Docker Documentation](https://docs.docker.com/config/containers/start-containers-automatically/#use-a-restart-policy))
 
 ## Logs
